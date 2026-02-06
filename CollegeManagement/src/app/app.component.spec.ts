@@ -14,16 +14,16 @@ describe('AppComponent', () => {
     expect(app).toBeTruthy();
   });
 
-  it(`should have the 'CollegeManagement' title`, () => {
+  it(`should have the portal title`, () => {
     const fixture = TestBed.createComponent(AppComponent);
     const app = fixture.componentInstance;
-    expect(app.title).toEqual('CollegeManagement');
+    expect(app.title).toEqual('College Management Portal');
   });
 
-  it('should render title', () => {
+  it('should render dashboard heading', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, CollegeManagement');
+    expect(compiled.querySelector('h1')?.textContent).toContain('College Management Portal');
   });
 });

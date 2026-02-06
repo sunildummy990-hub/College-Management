@@ -1,0 +1,151 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background: #f3f7ff;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  color: #1f2a44;
+}
+
+.portal {
+  margin: 0 auto;
+  max-width: 1100px;
+  padding: 2rem 1rem 3rem;
+}
+
+.portal__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+
+  h1 {
+    margin: 0.25rem 0;
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+  }
+
+  .subtitle {
+    margin: 0;
+    color: #546381;
+    max-width: 650px;
+  }
+
+  button {
+    border: 0;
+    border-radius: 0.75rem;
+    padding: 0.75rem 1rem;
+    background: #315efb;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+  }
+}
+
+.badge {
+  margin: 0;
+  display: inline-block;
+  background: #dbe6ff;
+  color: #2b50ce;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.stats-grid,
+.content-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.stats-grid {
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  margin-bottom: 1rem;
+}
+
+.content-grid {
+  grid-template-columns: 1.3fr 1fr;
+}
+
+.card {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1rem;
+  box-shadow: 0 10px 24px rgba(34, 60, 120, 0.08);
+}
+
+.stat-card {
+  p {
+    margin: 0;
+    color: #5f6f8d;
+  }
+
+  h2 {
+    margin: 0.4rem 0;
+  }
+
+  small {
+    color: #2f855a;
+    font-weight: 600;
+  }
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.9rem;
+
+  li {
+    border: 1px solid #ebf0ff;
+    border-radius: 0.75rem;
+    padding: 0.75rem;
+  }
+
+  p {
+    margin: 0.35rem 0;
+    color: #4d5c79;
+  }
+
+  span {
+    font-size: 0.8rem;
+    color: #6e7f9f;
+  }
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.35rem;
+
+  th,
+  td {
+    text-align: left;
+    padding: 0.55rem 0.25rem;
+    border-bottom: 1px solid #edf1fb;
+    font-size: 0.92rem;
+  }
+
+  th {
+    color: #5d6e8f;
+    font-weight: 600;
+  }
+}
+
+@media (max-width: 900px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .portal__header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .portal {
+    padding-top: 1.25rem;
+  }
+}
